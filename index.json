@@ -1,0 +1,63 @@
+{
+  "schema": "movexa-providers",
+  "providerRuntime": "movexa-js",
+  "name": "MOVEXA Providers",
+  "author": "WItE-LynX",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-18",
+  "homepage": "https://github.com/WItE-LynX/movexa-providers",
+  "sources": [
+    {
+      "id": "anikoto",
+      "name": "AniKoto",
+      "lang": "en",
+      "type": "anime",
+      "version": "1.0.0",
+      "description": "Anime streaming — sub & dub",
+      "domain": "https://anikototv.to",
+      "icon": "icons/anikoto.png",
+      "url": "providers/anikoto.js",
+      "sha256": "3d3ee18c770bbb261ab157c848e15dc10a33e47667b8d3c6b4c3ad2f81afecad",
+      "nsfw": false
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "lang": "en",
+      "type": "anime",
+      "version": "1.0.0",
+      "description": "Anime streaming — sub & dub",
+      "domain": "https://hianime.to",
+      "icon": "icons/hianime.png",
+      "url": "providers/hianime.js",
+      "sha256": "febfb317af265bcb02cdbf56bc0ac7111f844fab0df6aeaf2e1c18c70f749638",
+      "nsfw": false
+    },
+    {
+      "id": "fourkhdhub",
+      "name": "4K HDHub",
+      "lang": "en",
+      "type": "movie",
+      "version": "1.0.0",
+      "description": "Movies & series in 4K, 1080p and 720p",
+      "domain": "https://4khdhub.fans",
+      "icon": "icons/fourkhdhub.png",
+      "url": "providers/fourkhdhub.js",
+      "sha256": "cf1bfb93d67ef8ff7f35a836115fc4aa26dac516ca5ecf424a8e1c14e2d9c1b3",
+      "nsfw": false
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "lang": "en",
+      "type": "movie",
+      "version": "1.0.0",
+      "description": "Movies & web series with HubCloud links",
+      "domain": "https://vegamovies.navy",
+      "icon": "icons/vegamovies.png",
+      "url": "providers/vegamovies.js",
+      "sha256": "60bca22f203a0a65223ab9a6fc0630f8a4f49f59c7d7df6b9069603f3c7b62e1",
+      "nsfw": false
+    }
+  ]
+}
