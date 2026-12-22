@@ -1,8 +1,22 @@
-# MOVEXA Providers
+<div align="center">
 
-JavaScript streaming providers for [MOVEXA](https://github.com/WItE-LynX/MOVEXA).
-The app ships no providers; it fetches the manifest below, lets you install a
-provider, and runs each script inside its sandboxed QuickJS runtime.
+<img src="assets/banner.png" alt="WItE-LynX — MOVEXA-PROVIDERS" width="100%" />
+
+<h1>MOVEXA Providers</h1>
+
+<a href="https://github.com/WItE-LynX/MOVEXA"><img src="https://img.shields.io/badge/MOVEXA-38BDF8?style=for-the-badge&logo=android&logoColor=white&labelColor=0B0D14" alt="MOVEXA" /></a>
+<a href="#provider-contract"><img src="https://img.shields.io/badge/Runtime-QuickJS-A78BFA?style=for-the-badge&labelColor=0B0D14" alt="QuickJS runtime" /></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-A78BFA?style=for-the-badge&labelColor=0B0D14" alt="MIT License" /></a>
+<a href="index.json"><img src="https://img.shields.io/badge/Manifest-index.json-38BDF8?style=for-the-badge&logo=json&logoColor=white&labelColor=0B0D14" alt="Manifest" /></a>
+<a href="https://github.com/WItE-LynX"><img src="https://img.shields.io/badge/By-WItE--LynX-38BDF8?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0D14" alt="WItE-LynX" /></a>
+
+<p>
+JavaScript streaming providers for <a href="https://github.com/WItE-LynX/MOVEXA"><b>MOVEXA</b></a>.<br/>
+The app ships no providers; it fetches the manifest below, lets you install a provider,<br/>
+and runs each script inside its sandboxed QuickJS runtime.
+</p>
+
+</div>
 
 - **Manifest:** <https://raw.githubusercontent.com/WItE-LynX/movexa-providers/main/index.json>
 - **Runtime:** `movexa-js` (QuickJS via `flutter_js`)
@@ -110,3 +124,9 @@ These providers do not host, mirror, or distribute any media. They query
 publicly available pages at the user's request and return links to the MOVEXA
 player. MOVEXA and this repository are not affiliated with any of the sites.
 Users are responsible for complying with the laws that apply to them.
+
+---
+
+<div align="center">
+<sub>Part of the <a href="https://github.com/WItE-LynX"><b>WItE-LynX</b></a> constellation · white Iberian lynx · quiet commits, loud worlds.</sub>
+</div>
